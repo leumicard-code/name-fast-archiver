@@ -3,6 +3,9 @@
 # Fast Archiver
 
 ### Modern GTK 4 + libadwaita Archive Explorer & High-Speed Compressor
+<img width="1058" height="870" alt="fastArc" src="https://github.com/user-attachments/assets/2ab559c9-5995-4cac-8a95-532b5b3bd9ef" />
+<img width="1058" height="870" alt="aboutfast" src="https://github.com/user-attachments/assets/6d72a07e-a108-4b2c-a7f2-39162121a94b" />
+
 
 A fast, native, and beautiful archive manager for Linux.
 Built in pure Rust. No Electron. No bloat. No nonsense.
