@@ -1,0 +1,31 @@
+id: io.github.shaykadosh.FastArchiver
+runtime: org.gnome.Platform
+runtime-version: '50'
+sdk: org.gnome.Sdk
+command: fast-archiver
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=dri
+  - --filesystem=host
+modules:
+  - name: fast-archiver
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 target/release/fast-archiver /app/bin/fast-archiver
+      - install -Dm644 io.github.shaykadosh.FastArchiver.desktop /app/share/applications/io.github.shaykadosh.FastArchiver.desktop
+      - install -Dm644 io.github.shaykadosh.FastArchiver.svg /app/share/icons/hicolor/scalable/apps/io.github.shaykadosh.FastArchiver.svg
+    sources:
+      - type: dir
+        path: .
+        skip:
+          - target/debug
+          - target/release/deps
+          - target/release/build
+          - target/release/incremental
+          - target/release/.fingerprint
+          - build-dir
+          - repo
+          - .flatpak-builder
+          - '*.flatpak'

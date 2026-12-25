@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2230"/>
+      <stop offset="100%" stop-color="#12141c"/>
+    </linearGradient>
+    <linearGradient id="boxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="lidGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="zipGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)" stroke="#3b4252" stroke-width="2.5"/>
+  <!-- Archive Box Body -->
+  <rect x="28" y="42" width="72" height="60" rx="10" fill="url(#boxGrad)" stroke="#93c5fd" stroke-width="1.5" stroke-opacity="0.45"/>
+  <!-- Archive Box Lid -->
+  <rect x="24" y="28" width="80" height="20" rx="6" fill="url(#lidGrad)"/>
+  <!-- Zipper Track -->
+  <rect x="59" y="28" width="10" height="58" rx="3" fill="#1e3a8a" opacity="0.55"/>
+  <rect x="61" y="33" width="6" height="5" rx="1" fill="url(#zipGrad)"/>
+  <rect x="61" y="42" width="6" height="5" rx="1" fill="url(#zipGrad)"/>
+  <rect x="61" y="51" width="6" height="5" rx="1" fill="url(#zipGrad)"/>
+  <rect x="61" y="60" width="6" height="5" rx="1" fill="url(#zipGrad)"/>
+  <!-- Zipper Pull -->
+  <rect x="56" y="69" width="16" height="20" rx="5" fill="url(#zipGrad)"/>
+  <rect x="61" y="75" width="6" height="8" rx="2" fill="#1d4ed8"/>
+  <!-- Lightning Speed Accent -->
+  <path d="M90 66 L79 83 L86 83 L83 96 L96 77 L88 77 Z" fill="#fbbf24" stroke="#1e2230" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,28 @@
+[package]
+name = "fast-archiver"
+version = "1.0.0"
+edition = "2021"
+authors = ["Shay Kadosh"]
+description = "Modern GTK 4 + libadwaita Archive Explorer & High-Speed Compressor"
+
+[dependencies]
+adw = { version = "0.9", package = "libadwaita", features = ["v1_6"] }
+anyhow = "1.0"
+async-channel = "2"
+dirs = "5"
+flate2 = "1.0"
+gtk = { version = "0.11", package = "gtk4", features = ["v4_14"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sevenz-rust = { version = "0.6", features = ["compress"] }
+tar = "0.4"
+walkdir = "2.5"
+xz2 = "0.1"
+zip = { version = "0.6.6", default-features = false, features = ["deflate"] }
+zstd = { version = "0.13", features = ["zstdmt"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
